@@ -1,0 +1,3 @@
+- insert:
+    - id: leetcode-console
+      name: '@local/dsh-leetcode-console'

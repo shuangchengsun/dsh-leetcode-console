@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "LeetCode 刷题",
+    "description": "在 DSH 的右侧栏浏览力扣中国站题目和社区题解，并用 CodeMirror 编辑器把代码草稿保存在当前工作区。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

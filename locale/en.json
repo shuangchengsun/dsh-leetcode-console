@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "LeetCode Console",
+    "description": "Browse leetcode.cn problems and community solutions in the DSH right sidebar, and keep code drafts in the current workspace with a CodeMirror editor.",
+    "detail": "docs/DETAIL.md"
+  }
+}
